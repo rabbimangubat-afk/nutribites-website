@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NutriBites Cookies</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff8f0;
+  color: #3b2f2f;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #ffffffcc;
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+nav h1 {
+  color: #a05a2c;
+  font-size: 18px;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #3b2f2f;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #a05a2c;
+}
+
+/* SECTIONS */
+section {
+  padding: 100px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* HOME */
+.home {
+  text-align: center;
+  padding-top: 140px;
+}
+
+.home h2 {
+  font-size: 36px;
+  color: #a05a2c;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #a05a2c;
+  color: white;
+  border: none;
+  border-radius: 20px;
+}
+
+/* ABOUT */
+.about {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+/* FAQ */
+.faq-item {
+  background: #fff;
+  margin: 10px 0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.faq-question {
+  padding: 15px;
+  background: #f3d5b5;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.faq-answer {
+  display: none;
+  padding: 15px;
+}
+
+/* CONTACT */
+.contact {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+input, textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #a05a2c;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>NutriBites</h1>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#faq">FAQs</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<section id="home" class="home">
+  <h2>Nutritious Cookies for a Healthier Future</h2>
+  <p>NutriBites Cookies is a social enterprise helping fight child malnutrition through affordable, nutritious snacks.</p>
+  <button class="btn">Learn More</button>
+</section>
+
+<section id="about" class="about">
+  <h2>About Us</h2>
+  <p>NutriBites Cookies is a social enterprise focused on improving child nutrition in local communities by providing healthy, affordable snacks.</p>
+
+  <h3>Mission</h3>
+  <p>Improve child nutrition through accessible healthy food.</p>
+
+  <h3>Vision</h3>
+  <p>A future where every child has access to proper nutrition.</p>
+</section>
+
+<section id="faq">
+  <h2>FAQs</h2>
+
+  <div class="faq-item">
+    <div class="faq-question">What is NutriBites Cookies?</div>
+    <div class="faq-answer">A social enterprise that provides nutritious cookies for children.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">What problem does it solve?</div>
+    <div class="faq-answer">It addresses child malnutrition caused by lack of nutrients and poor access to food.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Who benefits?</div>
+    <div class="faq-answer">Children, low-income families, schools, and communities.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">How does it help?</div>
+    <div class="faq-answer">By providing affordable, nutritious cookies as a sustainable solution.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-question">Is this only a business?</div>
+    <div class="faq-answer">No, it is a social enterprise with community impact.</div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+
+  <p>📞 09947796248</p>
+  <p>📧 rabbimangubat@gmail.com</p>
+  <p>📍 Naga City, 4400 Philippines</p>
+
+  <input type="text" placeholder="Name">
+  <input type="email" placeholder="Email">
+  <textarea rows="5" placeholder="Message"></textarea>
+
+  <button>Send</button>
+</section>
+
+<script>
+const questions = document.querySelectorAll(".faq-question");
+
+questions.forEach(q => {
+  q.addEventListener("click", () => {
+    const answer = q.nextElementSibling;
+    answer.style.display = answer.style.display === "block" ? "none" : "block";
+  });
+});
+</script>
+
+</body>
+</html>
